@@ -11,9 +11,7 @@ Um jogo interativo de adivinhação desenvolvido com JavaScript puro (Vanilla JS
 
 Neste projeto, o jogador precisa adivinhar um número aleatório entre 1 e 20. O jogo fornece feedback em tempo real, gerencia a pontuação atual e armazena o recorde (Highscore) da sessão.
 
-> **Acesse o projeto online:** [Coloque o link do GitHub Pages aqui, se tiver]
 
----
 
 ## ✨ Funcionalidades
 
@@ -36,22 +34,13 @@ O projeto foi construído utilizando os fundamentos da web:
 
 ---
 
-## 🧠 Destaques do Código (Under the Hood)
 
-Este projeto demonstra conceitos importantes de JavaScript moderno:
-
-- **Operador Ternário:** Utilizado para simplificar condicionais e deixar o código mais limpo.
-  ```javascript
-  document.querySelector('.message').textContent = guess > numberRandom ? 'Alto' : 'Baixo';
-Event Listeners: Captura de interações do usuário sem poluir o HTML.
-
-Tipagem e Conversão: Uso do Number() para garantir que a entrada do formulário seja tratada como número.
 
 💻 Como Executar na sua Máquina
 Clone este repositório:
 
 Bash
-git clone [https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git](https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git)
+git clone [https://github.com/gustavo-programa/Guess-My-Number-.git]
 Navegue até a pasta do projeto:
 
 Bash
@@ -61,6 +50,6 @@ Abra o arquivo index.html diretamente no seu navegador ou utilize a extensão Li
 👨‍💻 Autor
 Desenvolvido por Gustavo Jeronimo
 
-[LinkedIn](Cole o link do seu LinkedIn aqui)
+[LinkedIn]( https://www.linkedin.com/in/gustavo-jeronimo/)
 
 GitHub
